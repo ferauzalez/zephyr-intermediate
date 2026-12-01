@@ -1,0 +1,213 @@
+{
+    "environment":{
+        "os":"Linux",
+        "zephyr_version":"v4.4.0",
+        "toolchain":"zephyr/gnu",
+        "commit_date":"2026-04-14T14:45:49-05:00",
+        "run_date":"2026-11-30T04:30:26+00:00",
+        "options":{
+            "help":null,
+            "zephyr_base":null,
+            "quiet":0,
+            "command":"twister",
+            "testsuite_root":[
+                "tests/temp_alarm"
+            ],
+            "platform":[
+                "native_sim"
+            ]
+        }
+    },
+    "testsuites":[
+        {
+            "name":"homework.unit.temp_alarm",
+            "arch":"posix",
+            "platform":"native_sim/native",
+            "path":"../zephyr-intermediate/tests/temp_alarm",
+            "run_id":"5efbf8ceb78e20f5d315bf22145fb32f",
+            "runnable":true,
+            "retries":0,
+            "toolchain":"host/gnu",
+            "status":"error",
+            "log":"Loading Zephyr default modules (Zephyr base).\n-- Application: /home/ferna/zephyr-intermediate/tests/temp_alarm\n-- CMake version: 3.31.6\n-- Found Python3: /home/ferna/zephyr-intermediate/.venv/bin/python3 (found suitable version \"3.13.5\", minimum required is \"3.12\") found components: Interpreter\n-- Cache files will be written to: /home/ferna/.cache/zephyr\n-- Zephyr version: 4.4.0 (/home/ferna/zephyr)\n-- Found west (found suitable version \"1.5.0\", minimum required is \"0.14.0\")\n-- Board: native_sim, qualifiers: native\n-- Found toolchain: host (gcc/ld)\n-- Found Dtc: /usr/bin/dtc (found suitable version \"1.7.2\", minimum required is \"1.4.6\")\n-- Found BOARD.dts: /home/ferna/zephyr/boards/native/native_sim/native_sim.dts\n-- Generated zephyr.dts: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/zephyr.dts\n-- Generated pickled edt: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/edt.pickle\n-- Generated devicetree_generated.h: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/include/generated/zephyr/devicetree_generated.h\nParsing /home/ferna/zephyr-intermediate/tests/temp_alarm/Kconfig\nLoaded configuration '/home/ferna/zephyr/boards/native/native_sim/native_sim_defconfig'\nMerged configuration '/home/ferna/zephyr-intermediate/tests/temp_alarm/prj.conf'\nMerged configuration '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/misc/generated/extra_kconfig_options.conf'\nConfiguration saved to '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/.config'\nKconfig header saved to '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/include/generated/zephyr/autoconf.h'\n-- Found GnuLd: /usr/bin/ld.bfd (found version \"2.44\")\n-- The C compiler identification is GNU 14.2.0\n-- The CXX compiler identification is GNU 14.2.0\n-- The ASM compiler identification is GNU\n-- Found assembler: /usr/bin/gcc\nCMake Warning at /home/ferna/zephyr/subsys/random/CMakeLists.txt:12 (message):\n  \n\n      Warning: CONFIG_TIMER_RANDOM_GENERATOR and CONFIG_TEST_CSPRNG_GENERATOR are\n      not truly random generators. This capability is not secure and it is\n      provided for testing purposes only. Use it carefully.\n\n\n-- Found gen_kobject_list: /home/ferna/zephyr/scripts/build/gen_kobject_list.py\n-- Configuring done (17.6s)\n-- Generating done (0.4s)\nCMake Warning:\n  Manually-specified variables were not used by the project:\n\n    TC_NAME\n\n\n-- Build files have been written to: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm\n[1/115] Preparing syscall dependency handling\n\n[2/115] Generating include/generated/zephyr/version.h\n-- Zephyr version: 4.4.0 (/home/ferna/zephyr), build: v4.4.0\n[3/115] Generating misc/generated/syscalls_subdirs.trigger\n[4/115] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json\n[5/115] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake\n[6/115] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h\n[7/115] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h\n[8/115] Generating include/generated/zephyr/driver-validation.h\n[9/115] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj\n[10/115] Generating ../../include/generated/zephyr/heap_constants.h\n[11/115] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj\n[12/115] Generating include/generated/zephyr/offsets.h\n[13/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj\n[14/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj\n[15/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj\n[16/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj\n[17/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj\n[18/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj\n[19/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj\n[20/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj\n[21/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj\n[22/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj\n[23/115] Building C object CMakeFiles/app.dir/home/ferna/zephyr-intermediate/app/modules/temp_alarm/src/temp_alarm.c.obj\n[24/115] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj\n[25/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj\n[26/115] Building C object CMakeFiles/app.dir/src/test_error_paths.c.obj\n[27/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj\n[28/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj\n[29/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj\n[30/115] Building C object CMakeFiles/app.dir/src/test_basic.c.obj\n[31/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj\n[32/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj\n[33/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj\n[34/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj\n[35/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj\n[36/115] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj\n[37/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj\n[38/115] Generating linker_zephyr_pre0.cmd\n[39/115] Building C object CMakeFiles/app.dir/src/sensor_fake.c.obj\nFAILED: CMakeFiles/app.dir/src/sensor_fake.c.obj \nccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=5efbf8ceb78e20f5d315bf22145fb32f -D__ZEPHYR__=1 -I/home/ferna/zephyr-intermediate/tests/temp_alarm/../../app/modules/temp_alarm/include -I/home/ferna/zephyr-intermediate/tests/temp_alarm/include -I/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/include/generated/zephyr -I/home/ferna/zephyr/include -I/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/include/generated -I/home/ferna/zephyr/soc/native/inf_clock -I/home/ferna/zephyr/boards/native/native_sim -I/home/ferna/zephyr/scripts/native_simulator/common/src/include -I/home/ferna/zephyr/scripts/native_simulator/native/src/include -I/home/ferna/zephyr/subsys/testsuite/include -I/home/ferna/zephyr/subsys/testsuite/coverage -I/home/ferna/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/ferna/zephyr-intermediate/tests/temp_alarm=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/ferna/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/ferna=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c17 -MD -MT CMakeFiles/app.dir/src/sensor_fake.c.obj -MF CMakeFiles/app.dir/src/sensor_fake.c.obj.d -o CMakeFiles/app.dir/src/sensor_fake.c.obj -c /home/ferna/zephyr-intermediate/tests/temp_alarm/src/sensor_fake.c\n/home/ferna/zephyr-intermediate/tests/temp_alarm/src/sensor_fake.c:44:25: error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?\n   44 |         .sample_fetch = fake_sensor_sample_fetch,\n      |                         ^~~~~~~~~~~~~~~~~~~~~~~~\n      |                         fake_sensor_channel_fetch\n[40/115] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/native_remap.c.obj\n[41/115] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/native_tasks.c.obj\n[42/115] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/cmdline.c.obj\n[43/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/posix_core_nsi.c.obj\n[44/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj\n[45/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj\n[46/115] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj\n[47/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/fatal.c.obj\n[48/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/cpuhalt.c.obj\n[49/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj\n[50/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_native_posix.c.obj\n[51/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/irq.c.obj\n[52/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/thread.c.obj\n[53/115] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/swap.c.obj\n[54/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj\n[55/115] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/soc.c.obj\n[56/115] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj\nninja: build stopped: subcommand failed.\n",
+            "reason":"Build failure - error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?",
+            "execution_time":"0.00",
+            "build_time":"25.12",
+            "testcases":[
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.fail_then_recover",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.init_without_device",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.below_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.init_threshold_out_of_range",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.at_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_threshold.new_threshold_clears_alarm",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.channel_get_error_propagates",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.set_threshold_out_of_range",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.above_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_reset.reset_clears_state",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_get_status.status_after_init",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.get_status_null",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                }
+            ]
+        },
+        {
+            "name":"homework.unit.temp_alarm.ordered",
+            "arch":"posix",
+            "platform":"native_sim/native",
+            "path":"../zephyr-intermediate/tests/temp_alarm",
+            "run_id":"24d2a862437104f4ad8b5d436578b8d0",
+            "runnable":true,
+            "retries":0,
+            "toolchain":"host/gnu",
+            "status":"error",
+            "log":"Loading Zephyr default modules (Zephyr base).\n-- Application: /home/ferna/zephyr-intermediate/tests/temp_alarm\n-- CMake version: 3.31.6\n-- Found Python3: /home/ferna/zephyr-intermediate/.venv/bin/python3 (found suitable version \"3.13.5\", minimum required is \"3.12\") found components: Interpreter\n-- Cache files will be written to: /home/ferna/.cache/zephyr\n-- Zephyr version: 4.4.0 (/home/ferna/zephyr)\n-- Found west (found suitable version \"1.5.0\", minimum required is \"0.14.0\")\n-- Board: native_sim, qualifiers: native\n-- Found toolchain: host (gcc/ld)\n-- Found Dtc: /usr/bin/dtc (found suitable version \"1.7.2\", minimum required is \"1.4.6\")\n-- Found BOARD.dts: /home/ferna/zephyr/boards/native/native_sim/native_sim.dts\n-- Generated zephyr.dts: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/zephyr.dts\n-- Generated pickled edt: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/edt.pickle\n-- Generated devicetree_generated.h: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/include/generated/zephyr/devicetree_generated.h\nParsing /home/ferna/zephyr-intermediate/tests/temp_alarm/Kconfig\nLoaded configuration '/home/ferna/zephyr/boards/native/native_sim/native_sim_defconfig'\nMerged configuration '/home/ferna/zephyr-intermediate/tests/temp_alarm/prj.conf'\nMerged configuration '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/misc/generated/extra_kconfig_options.conf'\nConfiguration saved to '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/.config'\nKconfig header saved to '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/include/generated/zephyr/autoconf.h'\n-- Found GnuLd: /usr/bin/ld.bfd (found version \"2.44\")\n-- The C compiler identification is GNU 14.2.0\n-- The CXX compiler identification is GNU 14.2.0\n-- The ASM compiler identification is GNU\n-- Found assembler: /usr/bin/gcc\n-- Found gen_kobject_list: /home/ferna/zephyr/scripts/build/gen_kobject_list.py\n-- Configuring done (17.6s)\n-- Generating done (0.4s)\nCMake Warning:\n  Manually-specified variables were not used by the project:\n\n    TC_NAME\n\n\n-- Build files have been written to: /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered\n[1/112] Preparing syscall dependency handling\n\n[2/112] Generating include/generated/zephyr/version.h\n-- Zephyr version: 4.4.0 (/home/ferna/zephyr), build: v4.4.0\n[3/112] Generating misc/generated/syscalls_subdirs.trigger\n[4/112] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json\n[5/112] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake\n[6/112] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h\n[7/112] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h\n[8/112] Generating include/generated/zephyr/driver-validation.h\n[9/112] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj\n[10/112] Generating ../../include/generated/zephyr/heap_constants.h\n[11/112] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj\n[12/112] Generating include/generated/zephyr/offsets.h\n[13/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj\n[14/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj\n[15/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj\n[16/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj\n[17/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj\n[18/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj\n[19/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf.c.obj\n[20/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj\n[21/112] Building C object CMakeFiles/app.dir/src/test_basic.c.obj\n[22/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj\n[23/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj\n[24/112] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj\n[25/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj\n[26/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj\n[27/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj\n[28/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj\n[29/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj\n[30/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj\n[31/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj\n[32/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj\n[33/112] Building C object CMakeFiles/app.dir/src/test_error_paths.c.obj\n[34/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj\n[35/112] Building C object CMakeFiles/app.dir/home/ferna/zephyr-intermediate/app/modules/temp_alarm/src/temp_alarm.c.obj\n[36/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj\n[37/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_native_posix.c.obj\n[38/112] Generating linker_zephyr_pre0.cmd\n[39/112] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/native_remap.c.obj\n[40/112] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/native_tasks.c.obj\n[41/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj\n[42/112] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj\n[43/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj\n[44/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/posix_core_nsi.c.obj\n[45/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj\n[46/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj\n[47/112] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj\n[48/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/cmdline.c.obj\n[49/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/misc.c.obj\n[50/112] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj\n[51/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/fatal.c.obj\n[52/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/posix_arch_if.c.obj\n[53/112] Building C object CMakeFiles/app.dir/src/sensor_fake.c.obj\nFAILED: CMakeFiles/app.dir/src/sensor_fake.c.obj \nccache /usr/bin/gcc -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -DTC_RUNID=24d2a862437104f4ad8b5d436578b8d0 -D__ZEPHYR__=1 -I/home/ferna/zephyr-intermediate/tests/temp_alarm/../../app/modules/temp_alarm/include -I/home/ferna/zephyr-intermediate/tests/temp_alarm/include -I/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/include/generated/zephyr -I/home/ferna/zephyr/include -I/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/include/generated -I/home/ferna/zephyr/soc/native/inf_clock -I/home/ferna/zephyr/boards/native/native_sim -I/home/ferna/zephyr/scripts/native_simulator/common/src/include -I/home/ferna/zephyr/scripts/native_simulator/native/src/include -I/home/ferna/zephyr/subsys/testsuite/include -I/home/ferna/zephyr/subsys/testsuite/coverage -I/home/ferna/zephyr/subsys/testsuite/ztest/include -fno-strict-aliasing -Werror -Os -imacros /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -gdwarf-4 -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/ferna/zephyr-intermediate/tests/temp_alarm=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/ferna/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/ferna=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c17 -MD -MT CMakeFiles/app.dir/src/sensor_fake.c.obj -MF CMakeFiles/app.dir/src/sensor_fake.c.obj.d -o CMakeFiles/app.dir/src/sensor_fake.c.obj -c /home/ferna/zephyr-intermediate/tests/temp_alarm/src/sensor_fake.c\n/home/ferna/zephyr-intermediate/tests/temp_alarm/src/sensor_fake.c:44:25: error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?\n   44 |         .sample_fetch = fake_sensor_sample_fetch,\n      |                         ^~~~~~~~~~~~~~~~~~~~~~~~\n      |                         fake_sensor_channel_fetch\n[54/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/cpuhalt.c.obj\n[55/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/irq.c.obj\n[56/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/cpu_wait.c.obj\n[57/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/thread.c.obj\n[58/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/nsi_if.c.obj\n[59/112] Building C object zephyr/arch/arch/posix/core/CMakeFiles/arch__posix__core.dir/swap.c.obj\n[60/112] Building C object zephyr/soc/soc/native/CMakeFiles/soc__native__inf_clock.dir/soc.c.obj\n[61/112] Building C object zephyr/subsys/testsuite/ztest/CMakeFiles/subsys__testsuite__ztest.dir/src/ztest_rules.c.obj\n[62/112] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj\n[63/112] Building C object zephyr/boards/native/native_sim/CMakeFiles/boards__native__native_sim.dir/irq_handler.c.obj\n[64/112] Building C object zephyr/subsys/testsuite/ztest/CMakeFiles/subsys__testsuite__ztest.dir/src/ztest_error_hook.c.obj\n[65/112] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj\n[66/112] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/native_sim_timer.c.obj\n[67/112] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj\n[68/112] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/posix_arch_console.c.obj\n[69/112] Building C object zephyr/subsys/testsuite/ztest/CMakeFiles/subsys__testsuite__ztest.dir/src/ztest_posix.c.obj\n[70/112] Building C object zephyr/subsys/testsuite/ztest/CMakeFiles/subsys__testsuite__ztest.dir/src/ztest.c.obj\nninja: build stopped: subcommand failed.\n",
+            "reason":"Build failure - error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?",
+            "execution_time":"0.00",
+            "build_time":"25.35",
+            "testcases":[
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fail_then_recover",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_without_device",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.below_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_threshold_out_of_range",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.at_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_threshold.new_threshold_clears_alarm",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.channel_get_error_propagates",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.set_threshold_out_of_range",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.above_threshold",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_reset.reset_clears_state",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_get_status.status_after_init",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.get_status_null",
+                    "execution_time":"0.00",
+                    "status":"blocked",
+                    "reason":"Build failure"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+2026-11-30 04:30:23,758 - twister - INFO - Using Ninja..
+2026-11-30 04:30:24,019 - twister - INFO - Zephyr version: v4.4.0
+2026-11-30 04:30:24,024 - twister - DEBUG - Running cmake script /home/ferna/zephyr/cmake/verify-toolchain.cmake
+2026-11-30 04:30:24,024 - twister - DEBUG - Calling cmake: /usr/bin/cmake -DFORMAT=json -P /home/ferna/zephyr/cmake/verify-toolchain.cmake
+2026-11-30 04:30:26,547 - twister - DEBUG - Finished running /home/ferna/zephyr/cmake/verify-toolchain.cmake
+2026-11-30 04:30:26,548 - twister - INFO - Using 'zephyr/gnu' toolchain variant.
+2026-11-30 04:30:30,540 - twister - DEBUG - Reading testsuite configuration files under /home/ferna/zephyr-intermediate/tests/temp_alarm...
+2026-11-30 04:30:30,541 - twister - DEBUG - Found possible testsuite in /home/ferna/zephyr-intermediate/tests/temp_alarm
+2026-11-30 04:30:30,546 - twister - DEBUG - No duplicates found.
+2026-11-30 04:30:30,546 - twister - DEBUG -  platform filter: ['native_sim']
+2026-11-30 04:30:30,546 - twister - DEBUG - platform_pattern: []
+2026-11-30 04:30:30,546 - twister - DEBUG -    vendor filter: []
+2026-11-30 04:30:30,546 - twister - DEBUG -      arch_filter: None
+2026-11-30 04:30:30,546 - twister - DEBUG -       tag_filter: None
+2026-11-30 04:30:30,546 - twister - DEBUG -      exclude_tag: None
+2026-11-30 04:30:30,546 - twister - DEBUG - Checking platform filter: ['native_sim']
+2026-11-30 04:30:30,547 - twister - INFO - Building initial testsuite list...
+2026-11-30 04:30:30,552 - twister - INFO - Built testsuite list in 0.01 seconds
+2026-11-30 04:30:30,553 - twister - INFO - Writing JSON report /home/ferna/zephyr-intermediate/twister-out/testplan.json
+2026-11-30 04:30:30,603 - twister - INFO - JOBS: 16
+2026-11-30 04:30:30,604 - twister - INFO - Adding tasks to the queue...
+2026-11-30 04:30:30,604 - twister - DEBUG - adding native_sim/native/host/gnu/homework.unit.temp_alarm
+2026-11-30 04:30:30,608 - twister - DEBUG - adding native_sim/native/host/gnu/homework.unit.temp_alarm.ordered
+2026-11-30 04:30:30,609 - twister - INFO - Added initial list of jobs to queue
+2026-11-30 04:30:30,633 - twister - DEBUG - Running cmake on /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-30 04:30:30,636 - twister - DEBUG - Calling cmake: /usr/bin/cmake -B/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered -DTC_RUNID=24d2a862437104f4ad8b5d436578b8d0 -DTC_NAME=homework.unit.temp_alarm.ordered -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/home/ferna/zephyr-intermediate/.venv/bin/python3 -DZEPHYR_TOOLCHAIN_VARIANT=host/gnu -S/home/ferna/zephyr-intermediate/tests/temp_alarm -DCONFIG_ZTEST_SHUFFLE=n -DBOARD=native_sim/native
+2026-11-30 04:30:30,638 - twister - DEBUG - Running cmake on /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-30 04:30:30,641 - twister - DEBUG - Calling cmake: /usr/bin/cmake -B/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm -DTC_RUNID=5efbf8ceb78e20f5d315bf22145fb32f -DTC_NAME=homework.unit.temp_alarm -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/home/ferna/zephyr-intermediate/.venv/bin/python3 -DZEPHYR_TOOLCHAIN_VARIANT=host/gnu -S/home/ferna/zephyr-intermediate/tests/temp_alarm -DBOARD=native_sim/native
+2026-11-30 04:30:30,690 - twister - DEBUG - Launched 16 jobs
+2026-11-30 04:30:48,811 - twister - DEBUG - Finished running cmake /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native in 18.17 seconds
+2026-11-30 04:30:48,815 - twister - DEBUG - build test: native_sim/native/host/gnu/homework.unit.temp_alarm.ordered
+2026-11-30 04:30:48,815 - twister - DEBUG - Building /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-30 04:30:48,816 - twister - DEBUG - Running /usr/bin/cmake --build /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered
+2026-11-30 04:30:48,821 - twister - DEBUG - Finished running cmake /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native in 18.18 seconds
+2026-11-30 04:30:48,825 - twister - DEBUG - build test: native_sim/native/host/gnu/homework.unit.temp_alarm
+2026-11-30 04:30:48,825 - twister - DEBUG - Building /home/ferna/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-30 04:30:48,826 - twister - DEBUG - Running /usr/bin/cmake --build /home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm
+2026-11-30 04:30:55,776 - twister - ERROR - native_sim/native         homework.unit.temp_alarm                           [31mERROR[39m: Build failure
+2026-11-30 04:30:55,777 - twister - ERROR - see: [33m/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/build.log[39m
+2026-11-30 04:30:55,996 - twister - ERROR - native_sim/native         homework.unit.temp_alarm.ordered                   [31mERROR[39m: Build failure
+2026-11-30 04:30:55,997 - twister - ERROR - see: [33m/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm.ordered/build.log[39m
+2026-11-30 04:30:56,009 - twister - INFO - 2 test scenarios (2 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+2026-11-30 04:30:56,020 - twister - INFO - [32m0 of 2[39m executed test configurations passed (0.00%), 0 built (not run), 0 failed, [31m2[39m errored, with no warnings in 32.26 seconds.
+2026-11-30 04:30:56,020 - twister - INFO - 0 of 26 executed test cases passed (0.00%), 26 blocked on 1 out of total 1473 platforms (0.07%).
+2026-11-30 04:30:56,020 - twister - INFO - [32m0[39m test configurations executed on platforms, [36m2[39m test configurations were only built.
+2026-11-30 04:30:56,020 - twister - INFO - Saving reports...
+2026-11-30 04:30:56,021 - twister - INFO - Writing JSON report /home/ferna/zephyr-intermediate/twister-out/twister.json
+2026-11-30 04:30:56,024 - twister - INFO - Writing xunit report /home/ferna/zephyr-intermediate/twister-out/twister.xml...
+2026-11-30 04:30:56,027 - twister - INFO - Writing xunit report /home/ferna/zephyr-intermediate/twister-out/twister_report.xml...
+2026-11-30 04:30:56,030 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+2026-11-30 04:30:56,030 - twister - INFO - The following issues were found (showing the top 10 items):
+2026-11-30 04:30:56,030 - twister - INFO - 1) homework.unit.temp_alarm on native_sim/native error (Build failure - error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?)
+2026-11-30 04:30:56,030 - twister - INFO - 2) homework.unit.temp_alarm.ordered on native_sim/native error (Build failure - error: fake_sensor_sample_fetch undeclared here (not in a function); did you mean fake_sensor_channel_fetch?)
+2026-11-30 04:30:56,030 - twister - INFO - 
+2026-11-30 04:30:56,030 - twister - INFO - To rerun the tests, call twister using the following commandline:
+2026-11-30 04:30:56,030 - twister - INFO - west twister -p <PLATFORM> -s <TEST ID>, for example:
+2026-11-30 04:30:56,030 - twister - INFO - 
+2026-11-30 04:30:56,030 - twister - INFO - west twister -p native_sim/native -s homework.unit.temp_alarm.ordered
+2026-11-30 04:30:56,030 - twister - INFO - or with west:
+2026-11-30 04:30:56,031 - twister - INFO - west build -p -b native_sim/native tests/temp_alarm -T homework.unit.temp_alarm.ordered
+2026-11-30 04:30:56,031 - twister - INFO - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+2026-11-30 04:30:56,031 - twister - INFO - Run completed
