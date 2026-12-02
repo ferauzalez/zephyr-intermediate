@@ -4,7 +4,7 @@
         "zephyr_version":"v4.4.0",
         "toolchain":"zephyr/gnu",
         "commit_date":"2026-04-14T14:45:49-05:00",
-        "run_date":"2026-11-30T04:32:40+00:00",
+        "run_date":"2026-12-02T14:18:32+00:00",
         "options":{
             "help":null,
             "zephyr_base":null,
@@ -24,7 +24,7 @@
             "arch":"posix",
             "platform":"native_sim/native",
             "path":"../zephyr-intermediate/tests/temp_alarm",
-            "run_id":"88477312cca7e974b7432a084e8d04ea",
+            "run_id":"73fb7ffe05b3d6ca952552366e298f54",
             "runnable":true,
             "retries":0,
             "toolchain":"host/gnu",
@@ -33,23 +33,7 @@
             "build_time":"0.00",
             "testcases":[
                 {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.channel_get_error_propagates",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.above_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.below_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_reset.reset_clears_state",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.init_without_device",
                     "status":"None"
                 },
                 {
@@ -65,15 +49,7 @@
                     "status":"None"
                 },
                 {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_get_status.status_after_init",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.at_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.get_status_null",
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_reset.reset_clears_state",
                     "status":"None"
                 },
                 {
@@ -81,7 +57,31 @@
                     "status":"None"
                 },
                 {
-                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.init_without_device",
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.above_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.at_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_get_status.status_after_init",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.channel_get_error_propagates",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_check.below_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.temp_alarm_invalid_input.get_status_null",
                     "status":"None"
                 }
             ]
@@ -91,7 +91,7 @@
             "arch":"posix",
             "platform":"native_sim/native",
             "path":"../zephyr-intermediate/tests/temp_alarm",
-            "run_id":"826593a3d2c00ac60d7dd1cb32e1edab",
+            "run_id":"a8a2b81049d7647be04573adc5dae0e6",
             "runnable":true,
             "retries":0,
             "toolchain":"host/gnu",
@@ -100,23 +100,7 @@
             "build_time":"0.00",
             "testcases":[
                 {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.channel_get_error_propagates",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.above_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.below_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_reset.reset_clears_state",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_without_device",
                     "status":"None"
                 },
                 {
@@ -132,15 +116,7 @@
                     "status":"None"
                 },
                 {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_get_status.status_after_init",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.at_threshold",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.get_status_null",
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_reset.reset_clears_state",
                     "status":"None"
                 },
                 {
@@ -148,7 +124,31 @@
                     "status":"None"
                 },
                 {
-                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_without_device",
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.above_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.at_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_get_status.status_after_init",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.channel_get_error_propagates",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_check.below_threshold",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fetch_error_propagates",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.get_status_null",
                     "status":"None"
                 }
             ]

@@ -1,0 +1,14 @@
+/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/NSI/common/src/nct.o: \
+ /home/ferna/zephyr/scripts/native_simulator//common/src/nct.c \
+ /home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_utils.h \
+ /home/ferna/zephyr/scripts/native_simulator/common/src/include/nct_if.h \
+ /home/ferna/zephyr/scripts/native_simulator//common/src/nsi_internal.h \
+ /home/ferna/zephyr/scripts/native_simulator//common/src/nsi_safe_call.h \
+ /home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_tracing.h \
+ /home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_utils.h
+/home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_utils.h:
+/home/ferna/zephyr/scripts/native_simulator/common/src/include/nct_if.h:
+/home/ferna/zephyr/scripts/native_simulator//common/src/nsi_internal.h:
+/home/ferna/zephyr/scripts/native_simulator//common/src/nsi_safe_call.h:
+/home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_tracing.h:
+/home/ferna/zephyr/scripts/native_simulator/common/src/include/nsi_utils.h:

@@ -1,0 +1,47 @@
+cmake:
+  application:
+    configuration-dir: '/home/ferna/zephyr-intermediate/tests/temp_alarm'
+    source-dir: '/home/ferna/zephyr-intermediate/tests/temp_alarm'
+  board:
+    name: 'native_sim'
+    path:
+     - '/home/ferna/zephyr/boards/native/native_sim'
+    qualifiers: 'native'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/ferna/zephyr/dts/bindings'
+    files:
+     - '/home/ferna/zephyr/boards/native/native_sim/native_sim.dts'
+    include-dirs:
+     - '/home/ferna/modules/hal/nxp/dts'
+     - '/home/ferna/modules/hal/stm32/dts'
+     - '/home/ferna/zephyr-intermediate/tests/temp_alarm/include'
+     - '/home/ferna/zephyr/include'
+     - '/home/ferna/zephyr/include/zephyr'
+     - '/home/ferna/zephyr/dts/common'
+     - '/home/ferna/zephyr/dts/vendor'
+     - '/home/ferna/zephyr/dts/rx'
+     - '/home/ferna/zephyr/dts/x86'
+     - '/home/ferna/zephyr/dts/xtensa'
+     - '/home/ferna/zephyr/dts/sparc'
+     - '/home/ferna/zephyr/dts/riscv'
+     - '/home/ferna/zephyr/dts/posix'
+     - '/home/ferna/zephyr/dts/arm64'
+     - '/home/ferna/zephyr/dts/arm'
+     - '/home/ferna/zephyr/dts/arc'
+     - '/home/ferna/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/ferna/zephyr/boards/native/native_sim/native_sim_defconfig'
+     - '/home/ferna/zephyr-intermediate/tests/temp_alarm/prj.conf'
+     - '/home/ferna/zephyr-intermediate/twister-out/native_sim_native/host_gnu/zephyr-intermediate/tests/temp_alarm/homework.unit.temp_alarm/zephyr/misc/generated/extra_kconfig_options.conf'
+    user-files:
+     - '/home/ferna/zephyr-intermediate/tests/temp_alarm/prj.conf'
+  toolchain:
+    name: 'host'
+    path: ''
+  zephyr:
+    version: '4.4.0'
+    zephyr-base: '/home/ferna/zephyr'
+version: '0.1.0'

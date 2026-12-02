@@ -26,3 +26,38 @@ INFO    - Writing xunit report /home/ferna/zephyr-intermediate/twister-out/twist
 INFO    - Run completed
 (.venv) ferna@Fernando:~/zephyr-intermediate$
 ```
+
+## Task 1
+
+I got the following output when I ran ` west twister -T tests/temp_alarm -p native_sim`. The output I taken of `handler.log` under the path `"\\wsl.localhost\Debian\home\ferna\zephyr-intermediate\twister-out\native_sim_native\host_gnu\zephyr-intermediate\tests\temp_alarm\homework.unit.temp_alarm.ordered"`
+
+```bash
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [temp_alarm_check]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.000 seconds
+ - PASS - [temp_alarm_check.test_above_threshold] duration = 0.000 seconds
+ - PASS - [temp_alarm_check.test_at_threshold] duration = 0.000 seconds
+ - PASS - [temp_alarm_check.test_below_threshold] duration = 0.000 seconds
+
+SUITE PASS - 100.00% [temp_alarm_get_status]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+ - PASS - [temp_alarm_get_status.test_status_after_init] duration = 0.000 seconds
+
+SUITE SKIP -   0.00% [temp_alarm_invalid_input]: pass = 0, fail = 0, skip = 4, total = 4 duration = 0.000 seconds
+ - SKIP - [temp_alarm_invalid_input.test_get_status_null] duration = 0.000 seconds
+ - SKIP - [temp_alarm_invalid_input.test_init_threshold_out_of_range] duration = 0.000 seconds
+ - SKIP - [temp_alarm_invalid_input.test_init_without_device] duration = 0.000 seconds
+ - SKIP - [temp_alarm_invalid_input.test_set_threshold_out_of_range] duration = 0.000 seconds
+
+SUITE PASS - 100.00% [temp_alarm_reset]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+ - PASS - [temp_alarm_reset.test_reset_clears_state] duration = 0.000 seconds
+
+SUITE SKIP -   0.00% [temp_alarm_sensor_errors]: pass = 0, fail = 0, skip = 3, total = 3 duration = 0.000 seconds
+ - SKIP - [temp_alarm_sensor_errors.test_channel_get_error_propagates] duration = 0.000 seconds
+ - SKIP - [temp_alarm_sensor_errors.test_fail_then_recover] duration = 0.000 seconds
+ - SKIP - [temp_alarm_sensor_errors.test_fetch_error_propagates] duration = 0.000 seconds
+
+SUITE PASS - 100.00% [temp_alarm_threshold]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+ - PASS - [temp_alarm_threshold.test_new_threshold_clears_alarm] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+```
